@@ -1,0 +1,55 @@
+body {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.display-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 16px 0;
+}
+
+.module {
+    margin: 16px auto;
+    padding: 16px;
+    border: 4px solid black;
+}
+
+.module .heading {
+    margin: -16px;
+    padding: 16px;
+    display: block;
+    background-color: lightpink;
+    border-bottom: 2px dashed black;
+    font-size: 28px;
+}
+
+.module .content {
+    display: block;
+    margin: 32px 0 0 0;
+    font-size: 18px;
+}
+
+.content ol, ul {
+    margin: 8px -8px 0 -8px;
+}
+
+.content li {
+    margin: 8px 0;
+}
+
+.content p {
+    margin: 0 0 0 0;
+}
+
+.content .subheading {
+    margin: 24px 0 0 0;
+    font-size: 20px;
+}
+
+.button {
+    border: 2px solid black;
+    padding: 8px;
+    background-color: lightpink;
+    color: black;
+}
